@@ -1,18 +1,55 @@
-Click on the **Customize** button on the left sidebar:
+# Overview
+
+The Datadog plugin for Grok Build connects the Grok Build agent to your Datadog organization through a preconfigured Datadog MCP server. Once it's installed, you can query logs, metrics, traces, dashboards, and more in the Grok Build chat.
+
+This guide explains how to install and configure the plugin, check that it works, and fix common problems. Installation takes three steps:
+
+1. Install the plugin
+2. Configure the plugin
+3. Sign in to Datadog
+
+# Prerequisites
+
+- A Datadog account
+- Grok Build installed
+
+# Installation
+
+## Step 1 - Install the plugin
+
+In the Grok Build sidebar, click **Customize**.
 
 <img width="1156" height="334" alt="image" src="https://github.com/user-attachments/assets/3a2bec8d-cc88-4f21-97b2-ed7e87e74d4b" />
 
-Search for `datadog`:
+In the marketplace, search for `Datadog` then click **Add* to add it.
 
 <img width="769" height="210" alt="image" src="https://github.com/user-attachments/assets/c72117a4-a900-46fb-86e8-ceefc46c7064" />
 
-Click **Add**:
+At first, the plugin shows an MCP error. This is expected: the Datadog MCP server cannot start because the site is not yet configured. Proceed to [Step 2]().
 
 <img width="774" height="533" alt="image" src="https://github.com/user-attachments/assets/e7ba0f74-8fc8-46d0-be78-c32f8f4875f8" />
 
-Click **Configure**, select a Datadog Domain and save:
+## Step 2 - Configure the plugin
+
+Click **Configure**, select a Datadog Domain, then click **Save**.
 
 <img width="486" height="560" alt="image" src="https://github.com/user-attachments/assets/802e88b6-e02d-480f-ba31-08d54a95ffd0" />
+
+ If you're not sure which site you use, check the URL in your browser when you're logged in to Datadog:
+
+| If your Datadog URL starts with | Enter | MCP domain              |
+| ------------------------------- | ----- | ----------------------- |
+| `https://app.datadoghq.com`     | `us1` | `mcp.datadoghq.com`     |
+| `https://us3.datadoghq.com`     | `us3` | `mcp.us3.datadoghq.com` |
+| `https://us5.datadoghq.com`     | `us5` | `mcp.us5.datadoghq.com` |
+| `https://app.datadoghq.eu`      | `eu`  | `mcp.datadoghq.eu`      |
+| `https://ap1.datadoghq.com`     | `ap1` | `mcp.ap1.datadoghq.com` |
+| `https://ap2.datadoghq.com`     | `ap2` | `mcp.ap2.datadoghq.com` |
+| `https://uk1.datadoghq.com`     | `uk1` | `mcp.uk1.datadoghq.com` |
+
+For more information, see [Getting Started with Datadog Sites](https://docs.datadoghq.com/getting_started/site/).
+
+## Step 3 - Sign in to Datadog
 
 Now the MCP section shows a **Sign in** button:
 
